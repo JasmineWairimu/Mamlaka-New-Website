@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Mamlaka Hub mark — editable vector
+  Open in Figma, Illustrator, Inkscape, or VS Code.
+  Toggle #background off for transparent exports.
+  Adjust colors in #mamlaka-gradient stops.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Mamlaka Hub mark">
+  <defs>
+    <linearGradient id="mamlaka-gradient" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3d4fd4" />
+      <stop offset="48%" stop-color="#7b2d9e" />
+      <stop offset="100%" stop-color="#5b2c83" />
+    </linearGradient>
+  </defs>
+
+  <!-- Delete or hide this group for a transparent logo -->
+  <g id="background">
+    <rect width="512" height="512" fill="#000000" />
+  </g>
+
+  <g
+    id="hub-mark"
+    stroke="url(#mamlaka-gradient)"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  >
+    <!-- Each arm: 3 curved bands (edit stroke-width or duplicate paths to refine) -->
+    <g id="arm-top-left" transform="rotate(180 256 256)">
+      <path id="arm-top-left-outer" stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path id="arm-top-left-mid" stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path id="arm-top-left-inner" stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g id="arm-top-right" transform="rotate(270 256 256)">
+      <path id="arm-top-right-outer" stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path id="arm-top-right-mid" stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path id="arm-top-right-inner" stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g id="arm-bottom-right">
+      <path id="arm-bottom-right-outer" stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path id="arm-bottom-right-mid" stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path id="arm-bottom-right-inner" stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g id="arm-bottom-left" transform="rotate(90 256 256)">
+      <path id="arm-bottom-left-outer" stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path id="arm-bottom-left-mid" stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path id="arm-bottom-left-inner" stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+  </g>
+</svg>

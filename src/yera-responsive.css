@@ -1,0 +1,724 @@
+/* Yera app — cross-page responsive (phone → desktop) */
+
+.app-shell.yera-nav {
+  overflow-x: clip;
+}
+
+.app-shell.yera-nav main {
+  min-width: 0;
+}
+
+.app-shell.yera-nav img,
+.app-shell.yera-nav video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container rhythm */
+@media (max-width: 900px) {
+  .app-shell.yera-nav .container {
+    width: min(1200px, calc(100% - 40px));
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell.yera-nav .container {
+    width: min(1200px, calc(100% - 28px));
+  }
+}
+
+/* Header — tablet & phone */
+@media (max-width: 1024px) {
+  .app-shell.yera-nav .header-inner .main-nav:not(.is-open) {
+    display: none;
+  }
+
+  .app-shell.yera-nav .menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+  }
+
+  .app-shell.yera-nav .header-actions {
+    gap: 10px;
+  }
+
+  .app-shell.yera-nav .header-actions .button-dark {
+    display: none;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: min(70vh, 520px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open a,
+  .app-shell.yera-nav .main-nav.is-open .nav-product-trigger {
+    width: 100%;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .app-shell.yera-nav .main-nav.is-open .nav-product-dropdown {
+    width: 100%;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open .nav-product-menu {
+    position: static;
+    width: 100%;
+    margin: 0 0 8px;
+    box-shadow: none;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  .app-shell.yera-nav .main-nav.is-open .nav-product-menu button {
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .yera-mobile-nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 14px 18px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--brand-purple-dark);
+    background: var(--mint);
+    border-radius: 999px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .yera-mobile-nav-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell.yera-nav .brand.brand-logo-only .brand-mark,
+  .app-shell.yera-nav .brand-mark {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* Footer newsletter in dark band */
+@media (max-width: 640px) {
+  .yera-newsletter--footer .yera-newsletter-copy h2 {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+
+  .yera-newsletter--footer .yera-newsletter-preview {
+    display: none;
+  }
+
+  .yera-newsletter-panel {
+    min-height: 0;
+  }
+
+  .yera-newsletter-form {
+    flex-direction: column;
+  }
+
+  .yera-newsletter-form button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .app-shell .yera-footer-dark {
+    padding-top: clamp(36px, 8vw, 48px);
+  }
+}
+
+/* About — hero uses yera-industry-hero padding */
+
+/* Product page */
+@media (max-width: 640px) {
+  .yera-product-hero-dark {
+    padding-top: clamp(24px, 6vw, 40px);
+    padding-bottom: clamp(32px, 6vw, 48px);
+  }
+
+  .yera-product-why-features {
+    gap: 14px;
+  }
+
+  .yera-product-contact-panel {
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .yera-product-phone-wrap {
+    max-width: min(240px, 78vw);
+    margin-inline: auto;
+  }
+}
+
+/* Home pillars & sections */
+@media (max-width: 640px) {
+  .mamlaka-pillars-head h2 {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+
+  .cellulant-hero-trust {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Shared app pages (FAQ, blog, onboarding) */
+@media (max-width: 640px) {
+  .app-shell.yera-nav .faq-aside h2,
+  .app-shell.yera-nav .onboarding-copy h1 {
+    font-size: clamp(32px, 8vw, 42px);
+  }
+
+  .app-shell.yera-nav .onboarding-card {
+    padding: 28px 22px;
+    box-shadow: 16px 16px 0 rgba(91, 44, 131, 0.08);
+  }
+
+  .app-shell.yera-nav .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell.yera-nav .policy-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Floating chat + cookies + safe areas */
+.floating-agent-chat {
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: max(18px, env(safe-area-inset-bottom, 0px));
+}
+
+.app-shell:has(.cookie-banner) .floating-agent-chat {
+  bottom: max(96px, calc(14vh + env(safe-area-inset-bottom, 0px)));
+}
+
+@media (max-width: 640px) {
+  .cookie-banner {
+    left: max(12px, env(safe-area-inset-left, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .cookie-actions {
+    flex-wrap: wrap;
+  }
+
+  .cookie-accept,
+  .cookie-decline {
+    min-height: 44px;
+  }
+
+  .floating-agent-chat-panel {
+    width: min(360px, calc(100% - 24px));
+    max-width: calc(100vw - 24px);
+    max-height: min(520px, calc(100dvh - 100px));
+  }
+}
+
+/* Modals */
+@media (max-width: 640px) {
+  .popup-backdrop {
+    padding: max(12px, env(safe-area-inset-top, 0px)) 12px max(12px, env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Prevent long strings from forcing horizontal scroll */
+.app-shell.yera-nav pre,
+.app-shell.yera-nav code,
+.app-shell.yera-nav .code-body {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+/* ─── Calm layouts (tablet & phone) — less visual noise ─── */
+
+@media (max-width: 900px) {
+  .cellulant-hero-exit {
+    display: none;
+  }
+
+  .cellulant-hero {
+    min-height: auto;
+    padding-top: clamp(88px, 14vw, 108px);
+  }
+
+  .yera-benefits-band,
+  .yera-platform-section,
+  .mamlaka-pillars-section,
+  .industry-solutions,
+  .developer-section,
+  .testimonial-section {
+    padding-top: clamp(52px, 10vw, 72px);
+    padding-bottom: clamp(52px, 10vw, 72px);
+  }
+
+  .yera-platform-row-partners {
+    display: none;
+  }
+
+  .yera-glass-card {
+    min-height: 0;
+    padding: 28px 22px 26px;
+  }
+
+  .yera-glass-card-index {
+    font-size: 40px;
+    top: 12px;
+    right: 14px;
+  }
+
+  .mamlaka-pillar-body p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+
+  .yera-newsletter-ring,
+  .yera-newsletter-node,
+  .yera-newsletter-bg {
+    display: none;
+  }
+
+  .yera-newsletter-topics {
+    display: none;
+  }
+
+  .app-shell .yera-footer-badge-label {
+    display: none;
+  }
+
+  .app-shell .yera-footer-glow {
+    opacity: 0.35;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Landing hero — copy-first, drop busy payment chips */
+  .cellulant-hero-grid .hero-payment-scene {
+    display: none;
+  }
+
+  .cellulant-trust-marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+    padding-inline: 20px;
+    gap: 12px 28px;
+  }
+
+  .cellulant-trust-marquee {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  /* Product hero — phone mockup only */
+  .yera-product-bento-col--left,
+  .yera-product-bento-col--right {
+    display: none !important;
+  }
+
+  .yera-bento-toast {
+    display: none !important;
+  }
+
+  .yera-product-bento-center {
+    order: 0 !important;
+    padding: 8px 0 0 !important;
+  }
+
+  .yera-product-hero-dark-demo {
+    order: -1;
+  }
+
+  .yera-product-hero-dark-features {
+    display: none;
+  }
+
+  .yera-product-usecases-intro-body {
+    display: none;
+  }
+
+  .yera-product-usecases-carousel-list {
+    display: none;
+  }
+
+  .industry-carousel-arrow {
+    display: none;
+  }
+
+  .industry-carousel-wrapper {
+    gap: 0;
+  }
+
+  .industry-image-card {
+    width: min(72vw, 280px);
+    height: 320px;
+  }
+
+  .developer-visual .code-window {
+    transform: none;
+    box-shadow: 12px 12px 0 rgba(91, 44, 131, 0.08);
+  }
+}
+
+/* Home & shared — phone layout polish */
+@media (max-width: 640px) {
+  .cellulant-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .cellulant-hero-actions .yera-btn,
+  .cellulant-hero-actions .cellulant-ghost-cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .yera-glass-card {
+    border-radius: 16px;
+  }
+
+  .mamlaka-pillar-card {
+    border-radius: 16px;
+  }
+
+  .industry-carousel {
+    scroll-padding-inline: 16px;
+    padding-inline: 4px;
+  }
+
+  .industry-image-card {
+    scroll-snap-align: center;
+  }
+
+  .yera-footer-dark {
+    padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .app-shell:has(.cookie-banner) main {
+    scroll-padding-bottom: 96px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell.yera-nav .site-header {
+    top: max(8px, env(safe-area-inset-top, 0px));
+    padding: 0 max(10px, env(safe-area-inset-left, 0px)) 0 max(10px, env(safe-area-inset-right, 0px));
+  }
+
+  .app-shell.yera-nav .header-inner {
+    height: 52px;
+    padding: 0 12px;
+    border-radius: 12px;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open {
+    left: 12px;
+    right: 12px;
+    top: calc(8px + 52px + 8px + env(safe-area-inset-top, 0px));
+    max-height: min(65vh, calc(100dvh - 88px));
+  }
+
+  .cellulant-hero {
+    padding-top: clamp(76px, 18vw, 96px);
+    padding-bottom: clamp(40px, 10vw, 56px);
+  }
+
+  .cellulant-hero h1 {
+    font-size: clamp(28px, 8.5vw, 40px);
+    line-height: 1.08;
+  }
+
+  .cellulant-hero-lede {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .cellulant-ghost-cta {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .yera-benefits-head h2,
+  .yera-platform-row-title {
+    font-size: clamp(22px, 6.2vw, 28px);
+  }
+
+  .yera-benefits-sub {
+    font-size: 14px;
+  }
+
+  .yera-glass-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .mamlaka-pillars-lede {
+    display: none;
+  }
+
+  .mamlaka-pillar-media {
+    height: 120px;
+  }
+
+  .industry-heading .industry-sub {
+    display: none;
+  }
+
+  .testimonial-quote-mark {
+    font-size: 56px;
+  }
+
+  .testimonial-card blockquote {
+    font-size: 18px;
+  }
+
+  .yera-about-team-card-body p:last-child {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+
+  .yera-product-usecases-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .yera-product-usecases-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .yera-product-usecases-pill {
+    flex: 0 0 auto;
+  }
+
+  .yera-product-stats-grid strong {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+}
+
+/* ─── Yera mobile: override legacy index.css header + stop horizontal scroll ─── */
+
+html {
+  overflow-x: clip;
+}
+
+.app-shell.yera-nav {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.app-shell.yera-nav main,
+.app-shell.yera-nav .yera-industry-page {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@media (max-width: 1024px) {
+  .app-shell.yera-nav .header-inner .main-nav:not(.is-open) {
+    display: none !important;
+  }
+
+  .app-shell.yera-nav .menu-button {
+    display: inline-flex !important;
+  }
+
+  .app-shell.yera-nav .header-actions .text-link,
+  .app-shell.yera-nav .header-actions .yera-header-cta {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Beat index.css sticky white header + full-width nav drawer */
+  .app-shell.yera-nav .site-header {
+    position: fixed !important;
+    top: max(8px, env(safe-area-inset-top, 0px)) !important;
+    left: 0 !important;
+    right: 0 !important;
+    padding: 0 max(10px, env(safe-area-inset-left, 0px)) 0 max(10px, env(safe-area-inset-right, 0px)) !important;
+    background: transparent !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .app-shell.yera-nav .site-header > .container.header-inner {
+    width: 100% !important;
+    max-width: 1180px;
+    height: 52px !important;
+    min-height: 52px;
+    padding: 0 12px !important;
+    margin: 0 auto;
+  }
+
+  .app-shell.yera-nav .brand,
+  .app-shell.yera-nav .brand.brand-logo-only {
+    min-width: 0 !important;
+  }
+
+  .app-shell.yera-nav .brand.brand-logo-only .brand-mark,
+  .app-shell.yera-nav .brand-mark {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  .app-shell.yera-nav .header-inner .main-nav:not(.is-open) {
+    display: none !important;
+  }
+
+  .app-shell.yera-nav .main-nav {
+    position: fixed !important;
+    top: calc(max(8px, env(safe-area-inset-top, 0px)) + 52px + 8px) !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 12px 16px 16px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    background: rgba(22, 14, 38, 0.96) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.35) !important;
+    max-height: min(65vh, calc(100dvh - 88px)) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    z-index: 250;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open {
+    display: flex !important;
+  }
+
+  .app-shell.yera-nav .main-nav a,
+  .app-shell.yera-nav .main-nav .nav-product-trigger {
+    width: 100% !important;
+    justify-content: space-between !important;
+    padding: 14px 0 !important;
+    color: rgba(255, 255, 255, 0.92) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+
+  .app-shell.yera-nav .main-nav .nav-product-menu {
+    position: static !important;
+    width: 100% !important;
+    margin: 0 0 8px !important;
+    box-shadow: none !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    background: rgba(0, 0, 0, 0.2) !important;
+  }
+
+  .app-shell.yera-nav .menu-button {
+    color: #fff !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  }
+
+  .app-shell.yera-nav .container {
+    width: min(1200px, calc(100% - 28px)) !important;
+  }
+
+  .app-shell.yera-nav .cookie-banner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    left: max(12px, env(safe-area-inset-left, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .app-shell.yera-nav .cookie-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .app-shell.yera-nav .cookie-accept {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .app-shell.yera-nav .popup-card {
+    width: min(100%, calc(100vw - 24px));
+    max-width: 100%;
+    grid-template-columns: 1fr !important;
+  }
+
+  .app-shell.yera-nav .email-popup-visual {
+    display: none;
+  }
+
+  .industry-carousel {
+    padding-inline: 0;
+  }
+
+  .industry-image-card {
+    width: min(78vw, 260px) !important;
+    height: 280px !important;
+  }
+
+  .developer-section .developer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .app-shell.yera-nav .email-popup.email-popup-large {
+    width: min(100%, calc(100vw - 24px)) !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    grid-template-columns: 1fr !important;
+    overflow-y: auto;
+  }
+
+  .app-shell.yera-nav .email-popup.email-popup-large .popup-image {
+    display: none !important;
+  }
+
+  .app-shell.yera-nav .email-popup.email-popup-large .popup-content {
+    padding: 28px 22px 32px;
+  }
+
+  .app-shell.yera-nav .email-popup.email-popup-large .popup-content h3 {
+    font-size: clamp(24px, 7vw, 30px);
+  }
+}
+
+@media (max-width: 1024px) {
+  body.yera-nav-menu-open {
+    overflow: hidden;
+    touch-action: none;
+  }
+}

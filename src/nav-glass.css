@@ -1,0 +1,1057 @@
+/* Floating glass nav (Cellulant-style) — Yera app shell */
+.app-shell {
+  overflow-x: clip;
+}
+
+.app-shell.yera-nav-home main,
+.app-shell.yera-nav-blog main,
+.app-shell.yera-nav-about main,
+.app-shell.yera-nav-industry main,
+.app-shell.yera-nav-policy main {
+  padding-top: 0;
+}
+
+.app-shell.yera-nav:not(.yera-nav-home):not(.yera-nav-blog):not(.yera-nav-about):not(.yera-nav-industry):not(.yera-nav-policy) main {
+  padding-top: calc(14px + 62px + 20px);
+}
+
+.app-shell:not(.yera-nav) main {
+  padding-top: 76px;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(22px) saturate(1.35);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 8px 32px rgba(91, 44, 131, 0.1);
+}
+
+/* Yera: floating dark glass pill (home + product + all app pages) */
+.app-shell.yera-nav .site-header {
+  top: 14px;
+  left: 0;
+  right: 0;
+  padding: 0 20px;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+.app-shell.yera-nav .header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  height: 62px;
+  padding: 0 22px;
+  background: rgba(22, 14, 38, 0.52);
+  backdrop-filter: blur(22px) saturate(1.25);
+  -webkit-backdrop-filter: blur(22px) saturate(1.25);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+}
+
+.app-shell.yera-nav .brand-name strong {
+  color: #fff;
+}
+
+.app-shell.yera-nav .brand-name small {
+  color: var(--brand-magenta);
+}
+
+.app-shell.yera-nav .main-nav a,
+.app-shell.yera-nav .nav-product-trigger,
+.app-shell.yera-nav .menu-button {
+  color: #fff;
+}
+
+.app-shell.yera-nav .main-nav a:hover,
+.app-shell.yera-nav .nav-product-trigger:hover {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.app-shell.yera-nav .nav-product-trigger svg {
+  color: #fff;
+}
+
+/* Beat legacy index.css purple circle + cropped logo positioning */
+.brand.brand-logo-only {
+  gap: 0;
+  min-width: 0;
+}
+
+.brand.brand-logo-only .brand-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 0;
+  background: transparent !important;
+  overflow: visible;
+}
+
+.brand.brand-logo-only .brand-mark img {
+  position: static !important;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  left: auto;
+  top: auto;
+  object-fit: contain;
+}
+
+.app-shell.yera-nav .brand.brand-logo-only {
+  gap: 0;
+}
+
+.app-shell.yera-nav .brand-mark {
+  width: 56px;
+  height: 56px;
+  background: transparent !important;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.app-shell.yera-nav .brand-mark img {
+  position: static !important;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  padding: 0;
+  object-fit: contain;
+  background: transparent !important;
+}
+
+/* Never paint a tile behind the mark (overrides index.css purple/white circles) */
+.app-shell .brand-mark,
+.app-shell .brand.brand-logo-only .brand-mark,
+.app-shell .site-footer .brand-mark {
+  background: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.app-shell .brand-mark img {
+  background: transparent !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Newsletter — lives inside footer */
+.yera-newsletter {
+  position: relative;
+  overflow: hidden;
+  scroll-margin-top: calc(72px + 16px);
+}
+
+.yera-newsletter--footer {
+  margin: 0;
+  padding: 0 0 clamp(36px, 4.5vw, 48px);
+  background: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.yera-newsletter--footer .yera-newsletter-kicker {
+  color: var(--mint);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.yera-newsletter--footer .yera-newsletter-kicker svg {
+  color: var(--mint);
+}
+
+.yera-newsletter--footer .yera-newsletter-copy h2 {
+  color: #fff;
+}
+
+.yera-newsletter--footer .yera-newsletter-accent {
+  background: linear-gradient(90deg, var(--mint) 0%, #fff 55%, var(--brand-magenta) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.yera-newsletter--footer .yera-newsletter-lede {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.yera-newsletter--footer .yera-newsletter-topics li {
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.yera-newsletter--footer .yera-newsletter-ring {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.yera-newsletter--footer .yera-newsletter-ring--b {
+  border-color: rgba(224, 56, 158, 0.28);
+}
+
+.yera-newsletter--footer .yera-newsletter-panel-inner {
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35);
+}
+
+.yera-newsletter-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.yera-newsletter-ring {
+  position: absolute;
+  border: 1px solid rgba(91, 44, 131, 0.12);
+  border-radius: 999px;
+}
+
+.yera-newsletter-ring--a {
+  width: min(520px, 90vw);
+  height: min(520px, 90vw);
+  right: -12%;
+  top: -55%;
+  animation: yera-newsletter-drift 18s ease-in-out infinite alternate;
+}
+
+.yera-newsletter-ring--b {
+  width: min(320px, 70vw);
+  height: min(320px, 70vw);
+  left: -8%;
+  bottom: -45%;
+  border-color: rgba(224, 56, 158, 0.15);
+  animation: yera-newsletter-drift 14s ease-in-out infinite alternate-reverse;
+}
+
+.yera-newsletter-node {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--brand-magenta);
+  border-radius: 999px;
+  box-shadow: 0 0 0 6px rgba(224, 56, 158, 0.12);
+}
+
+.yera-newsletter-node--1 {
+  top: 22%;
+  right: 18%;
+}
+
+.yera-newsletter-node--2 {
+  bottom: 28%;
+  left: 12%;
+  background: var(--purple);
+  box-shadow: 0 0 0 6px rgba(91, 44, 131, 0.12);
+}
+
+.yera-newsletter-node--3 {
+  top: 40%;
+  left: 42%;
+  width: 6px;
+  height: 6px;
+}
+
+@keyframes yera-newsletter-drift {
+  to {
+    transform: translate(12px, 10px) rotate(8deg);
+  }
+}
+
+.yera-newsletter-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(28px, 5vw, 48px);
+  align-items: center;
+}
+
+.yera-newsletter-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 8px 14px;
+  font: 700 11px 'DM Mono', monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--purple);
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(91, 44, 131, 0.12);
+  border-radius: 999px;
+}
+
+.yera-newsletter-copy h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  color: var(--brand-purple-dark);
+}
+
+.yera-newsletter-accent {
+  background: linear-gradient(90deg, var(--purple), var(--brand-magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.yera-newsletter-lede {
+  margin: 0 0 20px;
+  max-width: 480px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.yera-newsletter-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.yera-newsletter-topics li {
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--brand-purple-dark);
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(91, 44, 131, 0.1);
+  border-radius: 999px;
+}
+
+.yera-newsletter-panel {
+  position: relative;
+  min-height: 280px;
+}
+
+.yera-newsletter-panel-inner {
+  position: relative;
+  z-index: 2;
+  padding: clamp(22px, 3vw, 28px);
+  background: #fff;
+  border: 1px solid rgba(91, 44, 131, 0.1);
+  border-radius: 22px;
+  box-shadow: 0 20px 48px rgba(26, 11, 46, 0.1);
+}
+
+.yera-newsletter-panel-label {
+  margin: 0 0 6px;
+  font: 700 10px 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--purple);
+}
+
+.yera-newsletter-panel-hint {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.yera-newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.yera-newsletter-field {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.yera-newsletter-form input {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 14px;
+  color: var(--brand-purple-dark);
+  background: var(--brand-purple-soft);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.yera-newsletter-form input:focus {
+  outline: none;
+  background: #fff;
+  border-color: rgba(91, 44, 131, 0.25);
+}
+
+.yera-newsletter-form button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 18px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  background: var(--brand-gradient);
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.yera-newsletter-success {
+  text-align: center;
+  padding: 12px 8px 8px;
+}
+
+.yera-newsletter-success-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
+  color: var(--purple);
+  background: var(--brand-purple-soft);
+  border-radius: 14px;
+}
+
+.yera-newsletter-success h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--brand-purple-dark);
+}
+
+.yera-newsletter-success p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.yera-newsletter-preview {
+  position: absolute;
+  right: -8px;
+  bottom: -16px;
+  z-index: 1;
+  width: min(240px, 55%);
+  height: 200px;
+  pointer-events: none;
+}
+
+.yera-newsletter-preview-card {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  font-size: 10px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid rgba(91, 44, 131, 0.1);
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(26, 11, 46, 0.08);
+}
+
+.yera-newsletter-preview-card strong {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--brand-purple-dark);
+}
+
+.yera-newsletter-preview-card--back {
+  right: 0;
+  bottom: 0;
+  transform: rotate(6deg);
+  opacity: 0.55;
+}
+
+.yera-newsletter-preview-card--mid {
+  right: 16px;
+  bottom: 28px;
+  transform: rotate(-4deg);
+  opacity: 0.78;
+}
+
+.yera-newsletter-preview-card--front {
+  right: 32px;
+  bottom: 56px;
+  transform: rotate(2deg);
+  border-color: rgba(91, 44, 131, 0.16);
+  box-shadow: 0 16px 36px rgba(26, 11, 46, 0.12);
+}
+
+@media (max-width: 900px) {
+  .yera-newsletter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .yera-newsletter-preview {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 160px;
+    margin-top: 20px;
+  }
+
+  .yera-newsletter-preview-card--front {
+    right: 24px;
+    bottom: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yera-newsletter-ring {
+    animation: none;
+  }
+}
+
+/* Yera footer */
+.app-shell .yera-footer {
+  position: relative;
+  margin-top: 0;
+  padding: 0;
+  background: none;
+}
+
+.app-shell .yera-footer-dark {
+  position: relative;
+  overflow: hidden;
+  margin-top: clamp(32px, 5vw, 56px);
+  padding: clamp(48px, 7vw, 72px) 0 0;
+  color: rgba(255, 255, 255, 0.88);
+  background: linear-gradient(180deg, var(--brand-purple-dark) 0%, #0d0618 100%);
+}
+
+.app-shell .yera-footer-newsletter-wrap {
+  position: relative;
+  z-index: 1;
+  margin-bottom: clamp(32px, 4vw, 44px);
+}
+
+.app-shell .yera-footer p {
+  margin: 0;
+}
+
+.app-shell .yera-footer-glow {
+  position: absolute;
+  inset: -40% -20% auto;
+  height: 280px;
+  background: radial-gradient(ellipse at 50% 0%, rgba(91, 44, 131, 0.45) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+.app-shell .yera-footer-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 0.75fr)) minmax(0, 1.1fr);
+  gap: clamp(28px, 4vw, 48px);
+  padding: clamp(8px, 1.5vw, 12px) 0 clamp(40px, 5vw, 56px);
+}
+
+.app-shell .yera-footer-brand .brand-mark {
+  width: 52px;
+  height: 52px;
+}
+
+.app-shell .yera-footer-wordmark {
+  margin: 16px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff;
+  text-transform: lowercase;
+}
+
+.app-shell .yera-footer-wordmark-tag {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--brand-magenta);
+}
+
+.app-shell .yera-footer-lede {
+  margin: 14px 0 0;
+  max-width: 280px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.app-shell .yera-footer-region {
+  margin: 12px 0 0;
+  font: 600 10px 'DM Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.app-shell .yera-footer-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.app-shell .yera-footer-nav-label {
+  margin-bottom: 4px;
+  font: 600 10px 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.app-shell .yera-footer-nav a,
+.app-shell .yera-footer-nav button {
+  padding: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.82);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.app-shell .yera-footer-nav a:hover,
+.app-shell .yera-footer-nav button:hover {
+  color: var(--mint);
+}
+
+.app-shell .yera-footer-badges {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.app-shell .yera-footer-badges li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-shell .yera-footer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 6px 10px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+.app-shell .yera-footer-badge svg {
+  color: var(--mint);
+  flex-shrink: 0;
+}
+
+.app-shell .yera-footer-badge strong {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.app-shell .yera-footer-badge-label {
+  padding-left: 2px;
+  font-size: 11px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.app-shell .yera-footer-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 18px 0 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font: 500 10px 'DM Mono', monospace;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.app-shell .yera-footer-bottom-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-shell .yera-footer-bottom-links a {
+  color: rgba(255, 255, 255, 0.55);
+  transition: color 0.2s ease;
+}
+
+.app-shell .yera-footer-bottom-links a:hover {
+  color: var(--mint);
+}
+
+@media (max-width: 960px) {
+  .app-shell .yera-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .app-shell .yera-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .app-shell .yera-footer-trust {
+    grid-column: 1 / -1;
+  }
+
+  .app-shell .yera-footer-badges {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell .yera-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell .yera-footer-badges {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell .yera-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.app-shell.yera-nav .header-actions .button-dark {
+  color: #fff;
+  background: linear-gradient(135deg, var(--brand-blue), var(--brand-violet));
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(61, 79, 212, 0.35);
+}
+
+@media (max-width: 900px) {
+  .app-shell.yera-nav:not(.yera-nav-home):not(.yera-nav-blog) main {
+    padding-top: calc(12px + 56px + 16px);
+  }
+
+  .app-shell.yera-nav .header-inner {
+    position: relative;
+  }
+
+  .app-shell.yera-nav .main-nav {
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 12px 16px 16px;
+  }
+
+  .app-shell.yera-nav .main-nav.is-open {
+    top: calc(12px + 56px + 8px);
+    left: 20px;
+    right: 20px;
+    width: auto;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(22, 14, 38, 0.94);
+    backdrop-filter: blur(20px);
+  }
+
+  .app-shell.yera-nav .main-nav.is-open a,
+  .app-shell.yera-nav .main-nav.is-open .nav-product-trigger {
+    color: rgba(255, 255, 255, 0.92);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+  }
+
+  .app-shell.yera-nav .main-nav.is-open a:hover,
+  .app-shell.yera-nav .main-nav.is-open .nav-product-trigger:hover {
+    color: #fff;
+  }
+
+  .app-shell.yera-nav .menu-button {
+    color: #fff;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell.yera-nav .site-header {
+    padding: 0 12px;
+  }
+
+  .app-shell.yera-nav .header-inner {
+    height: 56px;
+    padding: 0 14px;
+  }
+}
+
+/* Floating agent chat */
+.floating-agent-chat {
+  position: fixed;
+  right: clamp(16px, 2.8vw, 28px);
+  bottom: clamp(18px, 3vw, 28px);
+  z-index: 220;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.floating-agent-chat > * {
+  pointer-events: auto;
+}
+
+.app-shell:has(.cookie-banner) .floating-agent-chat {
+  bottom: clamp(96px, 14vh, 120px);
+}
+
+.floating-agent-chat-panel {
+  width: min(360px, calc(100vw - 32px));
+  max-height: min(520px, calc(100vh - 120px));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(91, 44, 131, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 22px 56px rgba(26, 11, 46, 0.18);
+  animation: floating-agent-panel-in 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes floating-agent-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.floating-agent-chat-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 14px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--brand-purple-hero) 0%, var(--brand-purple-dark) 100%);
+}
+
+.floating-agent-chat-title {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.floating-agent-chat-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.floating-agent-chat-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--mint);
+  box-shadow: 0 0 0 3px rgba(199, 241, 223, 0.25);
+}
+
+.floating-agent-chat-close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.floating-agent-chat-thread {
+  flex: 1;
+  min-height: 160px;
+  max-height: 240px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: linear-gradient(180deg, rgba(238, 231, 247, 0.35) 0%, #fff 100%);
+}
+
+.floating-agent-chat-bubble {
+  max-width: 92%;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  border-radius: 14px;
+}
+
+.floating-agent-chat-bubble--agent {
+  align-self: flex-start;
+  color: var(--brand-purple-dark);
+  background: #fff;
+  border: 1px solid rgba(91, 44, 131, 0.1);
+  box-shadow: 0 6px 16px rgba(26, 11, 46, 0.05);
+}
+
+.floating-agent-chat-bubble--visitor {
+  align-self: flex-end;
+  color: #fff;
+  background: var(--purple);
+}
+
+.floating-agent-chat-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 16px 12px;
+}
+
+.floating-agent-chat-quick button {
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--purple);
+  background: var(--brand-purple-soft);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.floating-agent-chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 0 16px 12px;
+}
+
+.floating-agent-chat-form input {
+  min-width: 0;
+  padding: 11px 14px;
+  font-size: 13px;
+  border: 1px solid rgba(91, 44, 131, 0.16);
+  border-radius: 12px;
+}
+
+.floating-agent-chat-form input:focus {
+  outline: 2px solid rgba(91, 44, 131, 0.25);
+  outline-offset: 0;
+}
+
+.floating-agent-chat-form button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: #fff;
+  background: var(--brand-gradient);
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.floating-agent-chat-cta {
+  margin: 0 16px 16px;
+  padding: 11px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--purple);
+  background: #fff;
+  border: 1px solid rgba(91, 44, 131, 0.18);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.floating-agent-chat-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px 14px 22px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #fff;
+  background: var(--brand-gradient);
+  border: none;
+  border-radius: 999px;
+  box-shadow:
+    0 14px 36px rgba(91, 44, 131, 0.38),
+    0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+  cursor: pointer;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.floating-agent-chat-fab:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 44px rgba(91, 44, 131, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.16) inset;
+}
+
+.floating-agent-chat-fab:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .floating-agent-chat-fab-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .floating-agent-chat-fab {
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .floating-agent-chat-panel {
+    width: calc(100vw - 24px);
+  }
+}

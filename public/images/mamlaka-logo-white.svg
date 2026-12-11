@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" aria-hidden="true">
+  <g stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="rotate(180 256 256)">
+      <path stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g transform="rotate(270 256 256)">
+      <path stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g>
+      <path stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+    <g transform="rotate(90 256 256)">
+      <path stroke-width="20" d="M 256 78 A 178 178 0 0 1 434 256" />
+      <path stroke-width="20" d="M 256 104 A 152 152 0 0 1 408 256" />
+      <path stroke-width="20" d="M 256 130 A 126 126 0 0 1 382 256" />
+    </g>
+  </g>
+</svg>

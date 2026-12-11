@@ -1,0 +1,124 @@
+/* Privacy policy page — extends index.css policy block */
+
+.policy-content h4 {
+  margin: 22px 0 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.policy-content p strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.policy-content a {
+  color: var(--purple);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.policy-updated {
+  margin: -8px 0 28px;
+  font: 500 10px 'DM Mono', monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #aaa1ab;
+}
+
+.policy-block {
+  scroll-margin-top: calc(72px + 24px);
+  padding-top: 8px;
+  margin-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.policy-block:first-of-type {
+  margin-top: 24px;
+  border-top: 0;
+  padding-top: 0;
+}
+
+.policy-list {
+  margin: 12px 0 18px;
+  padding-left: 1.15rem;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.policy-list li {
+  margin-bottom: 8px;
+}
+
+.policy-list li::marker {
+  color: var(--purple);
+}
+
+.policy-address {
+  margin: 16px 0 20px;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.policy-address strong {
+  color: var(--ink);
+}
+
+.policy-content--privacy {
+  max-width: 760px;
+}
+
+.policy-content--solo {
+  max-width: min(760px, 100%);
+  margin-inline: auto;
+}
+
+.policy-table-wrap {
+  margin: 20px 0 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.policy-table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+
+.policy-table caption {
+  caption-side: top;
+  margin-bottom: 10px;
+  font: 600 10px 'DM Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #aaa1ab;
+  text-align: left;
+}
+
+.policy-table th,
+.policy-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.policy-table th {
+  background: var(--purple-soft);
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.policy-table td {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.yera-policy-hero {
+  border-bottom: 1px solid rgba(91, 44, 131, 0.12);
+}
